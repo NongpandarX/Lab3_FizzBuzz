@@ -1,22 +1,42 @@
 import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class FizzTest {
 
     @Test
-    void testMultiplesOf3AreFizz() {
-        assertTrue(Fizz.isFizz(3));
-        assertTrue(Fizz.isFizz(6));
-        assertTrue(Fizz.isFizz(9));
-        assertTrue(Fizz.isFizz(99));
+    void testAllMultiplesOf3From1To100() {
+        for (int n = 3; n <= 100; n += 3) {
+            assertTrue(Fizz.isFizz(n));
+        }
     }
 
     @Test
-    void testOtherNumbersAreNotFizz() {
+    void testAllNonMultiplesOf3From1To100() {
+        for (int n = 1; n <= 100; n++) {
+            if (n % 3 != 0) {
+                assertFalse(Fizz.isFizz(n));
+            }
+        }
+    }
+
+    @Test
+    void testBoundaryNumbers1To100() {
         assertFalse(Fizz.isFizz(1));
-        assertFalse(Fizz.isFizz(2));
-        assertFalse(Fizz.isFizz(4));
-        assertFalse(Fizz.isFizz(98));
+        assertTrue(Fizz.isFizz(3));
+        assertTrue(Fizz.isFizz(99));
+        assertFalse(Fizz.isFizz(100));
+    }
+
+    @Test
+    void testCountOfFizzIn1To100() {
+        int count = 0;
+        for (int n = 1; n <= 100; n++) {
+            if (Fizz.isFizz(n)) {
+                count++;
+            }
+        }
+        assertEquals(33, count);
     }
 }

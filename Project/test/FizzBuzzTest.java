@@ -10,24 +10,29 @@ public class FizzBuzzTest {
         assertEquals("4", FizzBuzz.convert(4));
         assertEquals("7", FizzBuzz.convert(7));
         assertEquals("98", FizzBuzz.convert(98));
+        assertEquals("100", FizzBuzz.convert(100));
     }
 
     @Test
-    void testFizzMultiplesOf3() {
-        assertEquals("Fizz", FizzBuzz.convert(3));
-        assertEquals("Fizz", FizzBuzz.convert(6));
-        assertEquals("Fizz", FizzBuzz.convert(9));
-        assertEquals("Fizz", FizzBuzz.convert(99));
+    void testFizzMultiplesOf3From1To100() {
+        for (int n = 3; n <= 100; n += 3) {
+            assertEquals("Fizz", FizzBuzz.convert(n));
+        }
     }
 
     @Test
     void testGenerate1To100() {
         String[] result = FizzBuzz.generate1To100();
         assertEquals(100, result.length);
-        assertEquals("1", result[0]);
-        assertEquals("2", result[1]);
-        assertEquals("Fizz", result[2]);
-        assertEquals("98", result[97]);
-        assertEquals("Fizz", result[98]);
+        int fizzCount = 0;
+        for (int n = 1; n <= 100; n++) {
+            if (n % 3 == 0) {
+                assertEquals("Fizz", result[n - 1]);
+                fizzCount++;
+            } else {
+                assertEquals(String.valueOf(n), result[n - 1]);
+            }
+        }
+        assertEquals(33, fizzCount);
     }
 }
