@@ -4,7 +4,9 @@ public class FizzBuzz {
         if (number % 3 == 0) {
             return "Fizz";
         }
-        // TODO (Peeraphat_0533): Add Buzz condition (divisible by 5)
+        if (number % 5 == 0) {
+            return "Buzz";
+        }
         return String.valueOf(number);
     }
 

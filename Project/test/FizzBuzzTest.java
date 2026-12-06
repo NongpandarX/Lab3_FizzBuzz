@@ -30,4 +30,11 @@ public class FizzBuzzTest {
         assertEquals("98", result[97]);
         assertEquals("Fizz", result[98]);
     }
+
+    @Test
+    void testBuzzMultiplesOf5() {
+        assertEquals("Buzz", FizzBuzz.convert(5));
+        assertEquals("Buzz", FizzBuzz.convert(10));
+        assertEquals("Buzz", FizzBuzz.convert(20));
+    }
 }
