@@ -58,8 +58,8 @@ class FizzBuzzTest {
     @Test
     void countOfEachWordIn1To100IsCorrect() {
         List<String> result = fb.generate(100);
-        assertEquals(6,  Collections.frequency(result, "FizzBuzz")); // 15,30,...,90
-        assertEquals(27, Collections.frequency(result, "Fizz"));     // หาร 3 ลงตัว 33 ตัว ลบ 6
-        assertEquals(14, Collections.frequency(result, "Buzz"));     // หาร 5 ลงตัว 20 ตัว ลบ 6
+        assertEquals(6,  Collections.frequency(result, "FizzBuzz"));
+        assertEquals(27, Collections.frequency(result, "Fizz"));
+        assertEquals(14, Collections.frequency(result, "Buzz"));
     }
 }
