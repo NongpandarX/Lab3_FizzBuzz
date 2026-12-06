@@ -1,6 +1,9 @@
 public class FizzBuzz {
     public static String convert(int number) {
-        return "";
+        if (number % 3 == 0) {
+            return "Fizz";
+        }
+        return String.valueOf(number);
     }
 
     public static void main(String[] args) {
