@@ -1,14 +1,27 @@
+import java.util.ArrayList;
+import java.util.List;
+
 public class FizzBuzz {
-    public static String convert(int number) {
-        if (number % 3 == 0) {
-            return "Fizz";
+
+    public String convert(int n) {
+        if (n % 3 == 0 && n % 5 == 0) return "FizzBuzz";  // ต้องเช็กก่อน Fizz/Buzz
+        if (n % 3 == 0) return "Fizz";
+        if (n % 5 == 0) return "Buzz";
+        return String.valueOf(n);
+    }
+
+    public List<String> generate(int max) {
+        List<String> result = new ArrayList<>();
+        for (int i = 1; i <= max; i++) {
+            result.add(convert(i));
         }
-        return String.valueOf(number);
+        return result;
     }
 
     public static void main(String[] args) {
-        for (int i = 1; i <= 100; i++) {
-            System.out.println(convert(i));
+        FizzBuzz fb = new FizzBuzz();
+        for (String s : fb.generate(100)) {
+            System.out.println(s);
         }
     }
 }
