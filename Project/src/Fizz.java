@@ -1,10 +1,13 @@
 public class Fizz {
     public static boolean isFizz(int number) {
-        return false;
+        return number % 3 == 0;
     }
 
     public static String convert(int number) {
-        return "";
+        if (isFizz(number)) {
+            return "Fizz";
+        }
+        return String.valueOf(number);
     }
 
     public static void main(String[] args) {

@@ -11,7 +11,7 @@
 
 ## โครงสร้างโฟลเดอร์
 - `AboutMyTeam/TeamWorkflow.md` : รายชื่อสมาชิกและการแบ่งงานของกลุ่ม
-- `Project/src/` : ไฟล์โค้ด Java
+- `Project/src/` : ไฟล์โค้ด Java (แต่ละคนแยกทำคลาสตามหน้าที่ แล้วค่อยรวมใน `main`)
 - `Project/test/` : ไฟล์ Unit Test (JUnit 5)
 - `Project/lib/` : ไฟล์ jar ของ JUnit 5
 
@@ -19,5 +19,5 @@
 ```bash
 javac -d Project/out -cp "Project/lib/junit-platform-console-standalone-1.11.4.jar" Project/src/*.java Project/test/*.java
 java -jar Project/lib/junit-platform-console-standalone-1.11.4.jar execute --class-path Project/out --scan-class-path
-java -cp Project/out FizzBuzz
+java -cp Project/out Fizz
 ```
