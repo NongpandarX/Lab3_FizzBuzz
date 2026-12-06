@@ -4,9 +4,9 @@ import java.util.List;
 public class FizzBuzz {
 
     public String convert(int n) {
-        if (n % 3 == 0 && n % 5 == 0) return "FizzBuzz";
-        if (n % 3 == 0) return "Fizz";
-        if (n % 5 == 0) return "Buzz";
+        if (Fizz.isFizz(n) && Buzz.isBuzz(n)) return "FizzBuzz";
+        if (Fizz.isFizz(n)) return "Fizz";
+        if (Buzz.isBuzz(n)) return "Buzz";
         return String.valueOf(n);
     }
 
