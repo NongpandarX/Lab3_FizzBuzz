@@ -19,5 +19,5 @@
 ```bash
 javac -d Project/out -cp "Project/lib/junit-platform-console-standalone-1.11.4.jar" Project/src/*.java Project/test/*.java
 java -jar Project/lib/junit-platform-console-standalone-1.11.4.jar execute --class-path Project/out --scan-class-path
-java -cp Project/out Fizz
+java -cp Project/out FizzBuzz
 ```
