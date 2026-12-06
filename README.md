@@ -1,23 +1,21 @@
-# Lab#3 - FizzBuzz (Java + JUnit TDD)
+# Lab3 FizzBuzz
 
-โครงการนี้เป็นส่วนหนึ่งของวิชา **CP353004 Software Engineering** (ปีการศึกษา 2/2569)
+งานกลุ่มกิจกรรม 3.3 วิชา CP353004 Software Engineering (2/2569)
 
-## รายละเอียดโครงการ
-พัฒนาโปรแกรม **Fizz Buzz** ด้วยภาษา Java ตามกระบวนการ **Test-Driven Development (TDD)** โดยใช้ **JUnit 5** สำหรับทำ Unit Testing
-
-โปรแกรมแสดงผลตัวเลขจำนวนเต็ม `1–100` โดยมีเงื่อนไขดังนี้:
-1. ตัวเลขที่เป็นผลคูณของ 3 แสดงคำว่า `Fizz`
-2. ตัวเลขที่เป็นผลคูณของ 5 แสดงคำว่า `Buzz`
-3. ตัวเลขที่เป็นผลคูณของทั้ง 3 และ 5 แสดงคำว่า `FizzBuzz`
-4. ตัวเลขอื่นๆ แสดงเป็นตัวเลขเดิม
+## รายละเอียดงาน
+เขียนโปรแกรม FizzBuzz ด้วยภาษา Java แบบ TDD และใช้ JUnit ทำ Unit Test โดยแสดงตัวเลข 1-100 ตามเงื่อนไขดังนี้
+- หาร 3 ลงตัว แสดง `Fizz`
+- หาร 5 ลงตัว แสดง `Buzz`
+- หารทั้ง 3 และ 5 ลงตัว แสดง `FizzBuzz`
+- เลขอื่นๆ แสดงเป็นตัวเลขเดิม
 
 ## โครงสร้างโฟลเดอร์
-- `AboutMyTeam/TeamWorkflow.md` — รายชื่อสมาชิก แบ่งหน้าที่ และขั้นตอนการทำงานร่วมกันของทีม
-- `Project/src/` — Source code ภาษา Java
-- `Project/test/` — Unit tests ด้วย JUnit 5
-- `Project/lib/` — JUnit 5 Console Standalone JAR
+- `AboutMyTeam/TeamWorkflow.md` : รายชื่อสมาชิกและการแบ่งงานของกลุ่ม
+- `Project/src/` : ไฟล์โค้ด Java (แต่ละคนแยกทำคลาสตามหน้าที่ แล้วค่อยรวมใน `main`)
+- `Project/test/` : ไฟล์ Unit Test (JUnit 5)
+- `Project/lib/` : ไฟล์ jar ของ JUnit 5
 
-## วิธี Compile และรัน Test ผ่าน Git Bash
+## วิธีรัน
 ```bash
 javac -d Project/out -cp "Project/lib/junit-platform-console-standalone-1.11.4.jar" Project/src/*.java Project/test/*.java
 java -jar Project/lib/junit-platform-console-standalone-1.11.4.jar execute --class-path Project/out --scan-class-path

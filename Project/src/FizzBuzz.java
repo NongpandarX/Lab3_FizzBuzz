@@ -1,7 +1,6 @@
 public class FizzBuzz {
     public static String convert(int number) {
-        // TODO (Nattapong_0389): Add FizzBuzz condition (divisible by 3 and 5)
-        if (number % 3 == 0) {
+        if (Fizz.isFizz(number)) {
             return "Fizz";
         }
         if (Buzz.isBuzz(number)) {
