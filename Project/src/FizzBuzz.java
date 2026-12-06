@@ -9,7 +9,11 @@ public class FizzBuzz {
     }
 
     public static String[] generate1To100() {
-        return new String[0];
+        String[] result = new String[100];
+        for (int i = 1; i <= 100; i++) {
+            result[i - 1] = convert(i);
+        }
+        return result;
     }
 
     public static void main(String[] args) {
